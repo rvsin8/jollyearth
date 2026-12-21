@@ -1,0 +1,57 @@
+[
+  {
+    "id": "coastal-plain",
+    "name": "Coastal Plain",
+    "region": "Southeastern North America",
+    "biome": "Grassland",
+    "status": "REFUGE",
+    "summary": "Longleaf pine savannas, wetlands and coastal landscapes hold a rich native flora. Fire and water sustain the region’s distinctive ecological patterns.",
+    "pressure": "Development and the loss of natural fire regimes reshape these habitats.",
+    "lat": 31,
+    "lon": -83
+  },
+  {
+    "id": "madagascar",
+    "name": "Madagascar",
+    "region": "Western Indian Ocean",
+    "biome": "Tropical forest",
+    "status": "REFUGE",
+    "summary": "Isolation produced extraordinary endemism across forests, drylands and highlands.",
+    "pressure": "Deforestation, fire and fragmented habitat threaten species found nowhere else.",
+    "lat": -19,
+    "lon": 47
+  },
+  {
+    "id": "tropical-andes",
+    "name": "Tropical Andes",
+    "region": "Northern and western South America",
+    "biome": "Alpine",
+    "status": "FRONTIER",
+    "summary": "Steep elevation gradients compress remarkable ecological variety into a narrow mountain chain.",
+    "pressure": "Roads, agriculture and warming climates change how species move between elevations.",
+    "lat": -10,
+    "lon": -75
+  },
+  {
+    "id": "atlantic-forest",
+    "name": "Atlantic Forest",
+    "region": "Eastern South America",
+    "biome": "Tropical forest",
+    "status": "REMNANT",
+    "summary": "A fragmented but exceptionally rich forest belt runs along Brazil’s Atlantic side.",
+    "pressure": "Restoration focuses on reconnecting remnants so wildlife can move between patches.",
+    "lat": -22,
+    "lon": -44
+  },
+  {
+    "id": "indo-burma",
+    "name": "Indo–Burma",
+    "region": "Mainland Southeast Asia",
+    "biome": "Grassland",
+    "status": "REFUGE",
+    "summary": "Rivers, forests and karst landscapes support striking biological diversity.",
+    "pressure": "Infrastructure, land conversion and wildlife trade create overlapping pressures.",
+    "lat": 18,
+    "lon": 103
+  }
+]
