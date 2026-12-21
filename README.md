@@ -2,6 +2,10 @@
 
 Earthbound is an interactive global biodiversity field atlas for exploring biomes, conservation hotspots, species, and environmental change.
 
+## This branch: a field index without a globe
+
+[Open the Field Index folder](field-index/) and open its `index.html` locally. Use the coordinate plot or jump straight to a place by name; both lead to the same keyboard-reachable notes. It runs without JavaScript, WebGL or map requests. Five existing catalogue entries are included, not a new biodiversity dataset. The [build and test commands](field-index/README.md) are in the folder.
+
 ## Live site
 
 https://rvsin8.github.io/jollyearth/
