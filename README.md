@@ -1,22 +1,18 @@
-# jollyearth
+# JollyEarth (historical preview)
 
-Earthbound is an interactive global biodiversity field atlas for exploring biomes, conservation hotspots, species, and environmental change.
+A small React/Three.js reconstruction of an earlier biodiversity atlas concept. Explore five hardcoded example locations on a rotatable globe, filter by the illustrative biome labels, and open a location detail card. This is not the expanded Earthbound application or a validated conservation dataset.
 
-## Live site
+## Run locally
 
-https://rvsin8.github.io/jollyearth/
+Node.js 20 or later; install the locked dependencies and build the GitHub Pages-relative path:
 
-## What is in this repo
+```sh
+npm ci
+npm run build
+npm run preview -- --host 127.0.0.1
+# Open /jollyearth/ on the printed local server.
+```
 
-- Deployable static site in `index.html`
-- Interactive biome filters and hotspot map
-- Biodiversity hotspot detail panel
-- Species, threat, and field-note content
-- Responsive layout
-- GitHub Pages deployment workflow
+Run `JOLLY_CHROMIUM=/path/to/chromium npm run test:browser` against the built preview for local desktop and narrow-screen interaction checks (an existing Chromium binary is required). The location cards and illustrative biome filter are keyboard accessible. Globe rotation is opt-in. Original locations and narrative descriptions are retained as examples, not evidence of measured habitat conditions or species status. No sourced quantitative conservation claims, risk forecasting, species database, live map service, or clinical/research use is provided. The original generated archive was not available for byte-for-byte source restoration.
 
-Every push to `main` deploys through `.github/workflows/deploy.yml`.
-
-## Source note
-
-This is a reconstructed, deployable source version based on the Earthbound project specification and deployed prototype. The original generated source archive was not available for direct export, so this is not represented as a byte-for-byte copy.
+The existing GitHub Pages workflow publishes on main pushes. A local production build is not proof of deployment. No new live site is needed to evaluate this historical preview.
